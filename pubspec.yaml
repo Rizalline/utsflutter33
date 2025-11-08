@@ -1,0 +1,17 @@
+name: profil
+description: A simple Flutter app with login, dashboard, profil, and pengaturan pages.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
